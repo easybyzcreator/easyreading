@@ -1,0 +1,8 @@
+
+{
+  "name": "EASY READING",
+  "description": "Seu hub de leitura inteligente. Transforme PDFs, Word e Kindle em áudio imersivo com IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,24 @@
+
+{
+  "name": "EASY READING",
+  "short_name": "EasyReading",
+  "description": "Seu hub de leitura imersiva com IA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A1E29",
+  "theme_color": "#00E6A8",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/8gGYMTYP/patitour-2026-02-13-T162836-786.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/8gGYMTYP/patitour-2026-02-13-T162836-786.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
